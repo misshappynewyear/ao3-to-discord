@@ -1,12 +1,12 @@
 {
-  "runId": "48190319889",
+  "runId": "48297981713",
   "runAttempt": 1,
-  "finishedAt": "2026-12-08T23:50:52.427Z",
+  "finishedAt": "2026-12-09T12:09:36.569Z",
   "success": true,
-  "skipped": false,
-  "postedSomething": true,
-  "postedCount": 8,
-  "modeUsed": "html",
+  "skipped": true,
+  "postedSomething": false,
+  "postedCount": 0,
+  "modeUsed": "atom",
   "failureStreakStartedAt": "",
   "failureAlertedAt": ""
 }
